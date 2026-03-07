@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Anton&display=swap");
+
+
+@import "tailwindcss";
+
+
+@theme {
+  --color-brand-black: #000000;
+  --color-brand-gray: #494F56;
+  --color-page-bg: #F7F7F7;
+
+  /* You can extend typography if you want; Inter as primary */
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    ui-sans-serif, sans-serif;
+  --font-heading: "Anton", "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "SF Pro Text", ui-sans-serif, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+/* Base element styles (no @apply, just plain CSS) */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-page-bg);
+  color: var(--color-brand-black);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}
+
+h4,
+h5,
+h6,
+p,
+span,
+a,
+li,
+button,
+input,
+textarea {
+  font-family: var(--font-sans);
+}
