@@ -2,23 +2,36 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
+import { Inter, Anton } from "next/font/google";
+
+// Inter = font principal (body, UI)
+// Anton = display / headings
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
+
+const anton = Anton({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-anton",
+});
 
 export const metadata: Metadata = {
-  title: "ReStyle — Your AI stylist",
+  title: "ReStyle — stilistul tău AI personal",
   description:
-    "ReStyle is your personal AI stylist that builds outfits from the clothes you already own and smart Vinted finds.",
+    "ReStyle este stilistul tău AI personal care construiește ținute din hainele pe care le ai deja și recomandări smart din Vinted.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="ro" className={`${inter.variable} ${anton.variable}`}>
       {/* 
-        font-sans -> uses Inter because we set it in @theme in globals.css
-        bg-[#F7F7F7] / text-black -> match brand book
+        font-sans -> Inter (setat în Tailwind @theme cu var(--font-inter))
+        font-heading / font-display -> Anton (var(--font-anton))
+        bg/text -> conform brand book
       */}
-      <body className="font-sans bg-[#F7F7F7] text-black">
-        {children}
-      </body>
+      <body className="font-sans bg-[#F7F7F7] text-black">{children}</body>
     </html>
   );
 }

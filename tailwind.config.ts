@@ -10,11 +10,11 @@ const config: Config = {
     extend: {
       fontFamily: {
         // Primary UI/body font – Inter (from brand book)
-        sans: ["Inter", "system-ui", "sans-serif"],
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
 
-        // Headings / big titles – Anton or bold Inter as fallback
-        heading: ["Anton", "Inter", "system-ui", "sans-serif"],
-        display: ["Anton", "Inter", "system-ui", "sans-serif"],
+        // Headings / big titles – Anton, with Inter as fallback
+        heading: ["var(--font-anton)", "var(--font-inter)", "system-ui", "sans-serif"],
+        display: ["var(--font-anton)", "var(--font-inter)", "system-ui", "sans-serif"],
       },
       colors: {
         "page-bg": "var(--color-page-bg)",
