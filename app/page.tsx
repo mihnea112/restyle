@@ -6,122 +6,125 @@ import { useState } from "react";
 const translations = {
   en: {
     navAbout: "About",
-    navFeatures: "Features",
-    navMission: "Mission",
-    navJoin: "Join waitlist",
+    navFeatures: "How it works",
+    navMission: "Our mission",
+    navJoin: "Join the waitlist",
 
-    heroKicker: "Personalized AI fashion",
-    heroTitleLine1: "ReStyle —",
-    heroTitleLine2: "Your AI stylist.",
+    heroKicker: "AI-powered wardrobe & resale",
+    heroTitleLine1: "ReStyle",
+    heroTitleLine2: "Your style. Your rules.",
     heroSubtitle:
-      "Discover outfits that actually work for you, using the clothes you already own.",
-    heroCtaPrimary: "Join the waitlist",
-    heroCtaSecondary: "Learn more",
+      "Scan your clothes, learn your best colors, and let your AI stylist build outfits from your wardrobe, with smart Vinted suggestions for pieces you’re missing.",
+    heroCtaPrimary: "Get early access",
+    heroCtaSecondary: "See how it works",
 
-    problemTitle: "Getting dressed shouldn’t be this hard.",
-    problem1Title: "Wasted time choosing",
+    problemTitle:
+      "Getting dressed shouldn’t feel like a daily decision crisis.",
+    problem1Title: "Too many options, no clear direction",
     problem1Body:
-      "Average person spends 15 minutes every morning deciding what to wear.",
-    problem2Title: "Color confusion",
+      "You scroll, you swipe, you change outfits three times… but nothing feels right for your day, your body, or your vibe.",
+    problem2Title: "No idea what actually suits you",
     problem2Body:
-      "Most don’t know which palettes really flatter them. ReStyle maps your best tones.",
-    problem3Title: "Nothing to wear",
+      "Most people never learn their real color palette or proportions. ReStyle maps the tones, shapes, and fits that actually work for you.",
+    problem3Title: "A full closet, but nothing to wear",
     problem3Body:
-      "The most sustainable garment is the one already in your closet. We help you find new ways to wear it.",
+      "The most sustainable outfit is built from what you already own. ReStyle unlocks new combinations and helps you sell what you don’t use.",
 
     reloveKicker: "Wardrobe stories.",
     reloveTitle: "Re–love",
     reloveVerb: "/ (verb)",
-    reloveLine1: "To give fashion a second story, a future beyond the first.",
+    reloveLine1:
+      "To give your clothes a second story — one that feels more like you, today.",
     reloveLine2:
-      "ReStyle isn’t just an app. It’s a movement. We combine sophisticated color analysis with personal styling AI to unlock the potential of your current wardrobe.",
-    reloveStoryTitle: "From cluttered closet to curated wardrobe",
+      "ReStyle is your AI stylist that starts from your real wardrobe. It learns your colors, your proportions, and your lifestyle, then turns what you already own into outfits you actually want to wear.",
+    reloveStoryTitle: "Our story",
     reloveStoryBody:
-      "In our early tests, one user scanned her wardrobe, removed 18 unused items and discovered 12 new outfits using only what she already owned.",
+      "The ReStyle symbol is inspired by one of the most recognizable elements in fashion: the hanger. The hanger represents the starting point of every outfit, the place where personal style begins. By transforming this everyday object into our logo, we highlight the idea that style doesn’t come from trends alone, but from how you reinterpret what you already have. The hanger shape also forms the silhouette of a garment, symbolizing creativity, experimentation, and the freedom to reinvent your look. At the center of the symbol sits the word ReStyle, integrated into the form itself. This represents the core idea of the brand: rethinking the way we approach fashion, making it smarter, more personal, and more accessible. Simple, bold, and instantly recognizable, the symbol reflects ReStyle’s mission: to help a new generation explore style with confidence, individuality, and curiosity.",
 
-    featuresColorTitle: "Color analysis",
+    featuresColorTitle: "Color & body analysis",
     featuresColorBody:
-      "Advanced AI scanning to discover your personal palette and best shades.",
-    featuresAiTitle: "AI assistant",
+      "AI-powered analysis of your face and body to understand your best tones, contrasts, and proportions no filters, no nonsense.",
+    featuresAiTitle: "AI stylist in your pocket",
     featuresAiBody:
-      "Your personal styling co-pilot available 24/7 for instant outfit advice.",
+      "Chat with a stylist that knows your wardrobe, your colors, and your lifestyle. Ask for outfit ideas, packing lists, or what to wear for a specific moment.",
     featuresOutfitTitle: "Outfits from your wardrobe",
     featuresOutfitBody:
-      "Generate outfits from your existing wardrobe after you upload photos of your clothes, plus Vinted suggestions to fill the gaps.",
-    featuresInsightsTitle: "Style insights",
+      "Upload photos of your clothes and let ReStyle generate complete outfits from what you already own, plus Vinted recommendations to complete the look when something is missing.",
+    featuresInsightsTitle: "Style & usage insights",
     featuresInsightsBody:
-      "Deep dives into your wearing habits and style evolution over time.",
+      "Track what you actually wear, which colors you gravitate towards, and where your wardrobe has gaps  so every new purchase is intentional.",
 
-    missionTitle: "Sustainable looks good on you.",
+    missionTitle: "Style that feels like you — and respects the planet.",
     missionLine1:
-      "We’re building more than an app; we’re building a community of conscious consumers who value style without the environmental cost.",
+      "We’re building more than a styling app. ReStyle is for people who care about looking good without feeding overconsumption.",
     missionLine2:
-      "Be the first to experience the future of dressing. Join our early access beta and help us shape the AI that will redefine your closet.",
-    missionCta: "Get early access",
+      "By focusing on your existing wardrobe first, then smart resale and targeted buys, we help you build a style you love with a much lighter footprint.",
+    missionCta: "Join the early access",
 
     footerLead:
-      "We’re reinventing the way people consume style – starting from the clothes they already own.",
+      "ReStyle is your AI stylist that starts in your wardrobe, not in a shopping cart.",
     footerRights: "All rights reserved.",
   },
 
   ro: {
     navAbout: "Despre",
-    navFeatures: "Funcționalități",
-    navMission: "Misiune",
+    navFeatures: "Cum funcționează",
+    navMission: "Misiunea noastră",
     navJoin: "Intră pe lista de așteptare",
 
-    heroKicker: "Stil personalizat cu AI",
-    heroTitleLine1: "ReStyle —",
-    heroTitleLine2: "Stilistul tău AI.",
+    heroKicker: "Garderoba ta, ghidată de AI",
+    heroTitleLine1: "ReStyle",
+    heroTitleLine2: "Stilul tău. Regulile tale.",
     heroSubtitle:
-      "Descoperă ținute care chiar ți se potrivesc, folosind hainele pe care le ai deja.",
-    heroCtaPrimary: "Intră pe lista de așteptare",
-    heroCtaSecondary: "Află mai multe",
+      "Scanezi hainele, afli ce culori și croieli te avantajează, iar stilistul tău AI îți construiește ținute din garderoba existentă – cu sugestii smart din Vinted pentru piesele care lipsesc.",
+    heroCtaPrimary: "Intră în early access",
+    heroCtaSecondary: "Vezi cum funcționează",
 
-    problemTitle: "Să te îmbraci nu ar trebui să fie atât de complicat.",
-    problem1Title: "Timp pierdut în fața dulapului",
+    problemTitle:
+      "Să te îmbraci nu ar trebui să fie o criză zilnică de decizie.",
+    problem1Title: "Prea multe opțiuni, zero direcție",
     problem1Body:
-      "În medie, petrecem 15 minute în fiecare dimineață doar ca să decidem cu ce ne îmbrăcăm.",
-    problem2Title: "Confuzie la culori",
+      "Scrollezi, probezi, schimbi trei ținute… dar nimic nu pare potrivit pentru ziua, corpul sau vibe-ul tău.",
+    problem2Title: "Nu știi ce te avantajează cu adevărat",
     problem2Body:
-      "Majoritatea nu știu ce palete îi avantajează cu adevărat. ReStyle îți mapează nuanțele ideale.",
-    problem3Title: "„Nu am cu ce să mă îmbrac”",
+      "Puțini își cunosc paleta reală de culori sau proporțiile. ReStyle îți mapează nuanțele, contrastele și croielile care chiar te pun în valoare.",
+    problem3Title: "Dulap plin, dar „nu am cu ce să mă îmbrac”",
     problem3Body:
-      "Cel mai sustenabil articol este cel pe care îl ai deja. Noi te ajutăm să-l porți în moduri noi.",
+      "Cel mai sustenabil outfit e construit din ce ai deja. ReStyle îți deblochează combinații noi și te ajută să vinzi hainele nefolosite pe Vinted.",
 
     reloveKicker: "Povești din garderobă.",
     reloveTitle: "Re–love",
     reloveVerb: "/ (verb)",
     reloveLine1:
-      "Să dai hainelor o a doua poveste, un viitor dincolo de prima purtare.",
+      "Să dai hainelor tale o a doua poveste – una care ți se potrivește mai bine acum.",
     reloveLine2:
-      "ReStyle nu este doar o aplicație, ci o mișcare. Combinăm o analiză sofisticată de culori cu un stilist personal AI ca să deblocăm potențialul garderobei tale actuale.",
-    reloveStoryTitle: "De la dulap aglomerat la garderobă curată",
+      "ReStyle este stilistul tău AI care pornește din garderoba reală. Îți învață culorile, proporțiile și stilul de viață, apoi transformă hainele pe care le ai deja în ținute pe care chiar vrei să le porți.",
+    reloveStoryTitle: "Povestea noastra",
     reloveStoryBody:
-      "În testele noastre inițiale, o utilizatoare și-a scanat garderoba, a scos 18 articole nefolosite și a descoperit 12 ținute noi folosind doar hainele pe care le avea deja.",
+      "Simbolul ReStyle este inspirat de unul dintre cele mai ușor de recunoscut elemente din fashion: umerașul. Umerașul reprezintă punctul de plecare al fiecărei ținute, locul unde începe stilul personal. Transformând acest obiect de zi cu zi în logo-ul nostru, evidențiem ideea că stilul nu vine doar din trenduri, ci din modul în care reinterpretăm ceea ce avem deja. Forma umerașului sugerează, în același timp, silueta unei piese vestimentare, simbolizând creativitatea, experimentarea și libertatea de a-ți reinventa look-ul. În centrul simbolului se află cuvântul ReStyle, integrat direct în formă. Acest lucru reflectă ideea centrală a brandului: regândirea modului în care abordăm moda, într-un mod mai inteligent, mai personal și mai accesibil. Simplu, îndrăzneț și ușor de recunoscut, simbolul reflectă misiunea ReStyle: de a ajuta o nouă generație să își exploreze stilul cu încredere, individualitate și curiozitate.",
 
-    featuresColorTitle: "Analiză de culori",
+    featuresColorTitle: "Analiză de culori și corp",
     featuresColorBody:
-      "Scanare AI avansată pentru a descoperi paleta ta personală și nuanțele care te avantajează.",
-    featuresAiTitle: "Asistent AI",
+      "Analiză AI a feței și a siluetei pentru a înțelege ce nuanțe, contraste și proporții te avantajează – fără filtre, fără bullshit.",
+    featuresAiTitle: "Stilist AI în buzunar",
     featuresAiBody:
-      "Stilistul tău personal, disponibil non-stop pentru recomandări rapide de ținute.",
+      "Un stilist care îți cunoaște garderoba, culorile și rutina. Îl întrebi ce să porți la o întâlnire, la facultate sau într-o zi normală și îți răspunde pe loc.",
     featuresOutfitTitle: "Ținute din garderoba ta",
     featuresOutfitBody:
-      "Generezi ținute din garderoba ta existentă, după ce ai încărcat poze cu hainele, plus sugestii din Vinted pentru golurile din garderobă.",
+      "Încarci poze cu hainele tale și ReStyle îți generează ținute complete din garderoba existentă, plus sugestii din Vinted atunci când îți lipsește o piesă cheie.",
     featuresInsightsTitle: "Insights de stil",
     featuresInsightsBody:
-      "Analize despre cum îți porți hainele și cum evoluează stilul tău în timp.",
+      "Vezi ce porți cel mai des, ce culori alegi instinctiv și unde ai goluri în garderobă – ca să cumperi mai puțin, dar mai bine.",
 
-    missionTitle: "Sustenabilul arată bine pe tine.",
+    missionTitle: "Stil care ți se potrivește și planetei.",
     missionLine1:
-      "Construim mai mult decât o aplicație – construim o comunitate de oameni care apreciază stilul fără costul de mediu.",
+      "Construim mai mult decât o aplicație de styling. ReStyle este pentru oamenii care vor să arate bine fără să alimenteze consumul în exces.",
     missionLine2:
-      "Fii printre primii care testează viitorul felului în care ne îmbrăcăm. Intră în beta-ul de early access și ajută-ne să modelăm AI-ul care îți va redefini garderoba.",
+      "Începem cu hainele pe care le ai deja, apoi adăugăm resale și cumpărături smart, ca să îți construiești un stil în care ai încredere, cu un impact mai mic asupra mediului.",
     missionCta: "Intră în early access",
 
     footerLead:
-      "Reinventăm modul în care oamenii consumă stil – începând de la hainele pe care le au deja.",
+      "ReStyle este stilistul tău AI care pornește din garderoba ta, nu dintr-un coș de cumpărături.",
     footerRights: "Toate drepturile rezervate.",
   },
 };
@@ -335,9 +338,13 @@ export default function HomePage() {
       <footer className="bg-white">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 text-xs text-brand-gray sm:flex-row sm:items-center sm:justify-between sm:px-6 sm:text-sm lg:px-8">
           <div>
-            <span className="text-[0.7rem] font-semibold tracking-[0.3em] text-brand-black sm:text-xs">
-              RESTYLE
-            </span>
+            <div className="flex items-center gap-2">
+              <img
+                src="/logo.png"
+                alt="ReStyle"
+                className="h-12 w-auto object-contain sm:h-9"
+              />
+            </div>
             <p className="mt-2 max-w-md text-xs sm:text-sm">{t.footerLead}</p>
           </div>
           <div className="text-xs text-brand-gray sm:text-sm">
