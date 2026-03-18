@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import WaitlistModal from "@/components/WaitlistModal";
 
 // Mic dictionar de traduceri
 const translations = {
@@ -14,12 +15,12 @@ const translations = {
     heroTitleLine1: "ReStyle",
     heroTitleLine2: "Your style. Your rules.",
     heroSubtitle:
-      "Scan your clothes, learn your best colors, and let your AI stylist build outfits from your wardrobe, with smart Vinted suggestions for pieces you’re missing.",
+      "Scan your clothes, learn your best colors, and let your AI stylist build outfits from your wardrobe, with smart Vinted suggestions for pieces you're missing.",
     heroCtaPrimary: "Get early access",
     heroCtaSecondary: "See how it works",
 
     problemTitle:
-      "Getting dressed shouldn’t feel like a daily decision crisis.",
+      "Getting dressed shouldn't feel like a daily decision crisis.",
     problem1Title: "Too many options, no clear direction",
     problem1Body:
       "You scroll, you swipe, you change outfits three times… but nothing feels right for your day, your body, or your vibe.",
@@ -28,7 +29,7 @@ const translations = {
       "Most people never learn their real color palette or proportions. ReStyle maps the tones, shapes, and fits that actually work for you.",
     problem3Title: "A full closet, but nothing to wear",
     problem3Body:
-      "The most sustainable outfit is built from what you already own. ReStyle unlocks new combinations and helps you sell what you don’t use.",
+      "The most sustainable outfit is built from what you already own. ReStyle unlocks new combinations and helps you sell what you don't use.",
 
     reloveKicker: "Wardrobe stories.",
     reloveTitle: "Re–love",
@@ -39,7 +40,7 @@ const translations = {
       "ReStyle is your AI stylist that starts from your real wardrobe. It learns your colors, your proportions, and your lifestyle, then turns what you already own into outfits you actually want to wear.",
     reloveStoryTitle: "Our story",
     reloveStoryBody:
-      "The ReStyle symbol is inspired by one of the most recognizable elements in fashion: the hanger. The hanger represents the starting point of every outfit, the place where personal style begins. By transforming this everyday object into our logo, we highlight the idea that style doesn’t come from trends alone, but from how you reinterpret what you already have. The hanger shape also forms the silhouette of a garment, symbolizing creativity, experimentation, and the freedom to reinvent your look. At the center of the symbol sits the word ReStyle, integrated into the form itself. This represents the core idea of the brand: rethinking the way we approach fashion, making it smarter, more personal, and more accessible. Simple, bold, and instantly recognizable, the symbol reflects ReStyle’s mission: to help a new generation explore style with confidence, individuality, and curiosity.",
+      "The ReStyle symbol is inspired by one of the most recognizable elements in fashion: the hanger. The hanger represents the starting point of every outfit, the place where personal style begins. By transforming this everyday object into our logo, we highlight the idea that style doesn't come from trends alone, but from how you reinterpret what you already have. The hanger shape also forms the silhouette of a garment, symbolizing creativity, experimentation, and the freedom to reinvent your look. At the center of the symbol sits the word ReStyle, integrated into the form itself. This represents the core idea of the brand: rethinking the way we approach fashion, making it smarter, more personal, and more accessible. Simple, bold, and instantly recognizable, the symbol reflects ReStyle's mission: to help a new generation explore style with confidence, individuality, and curiosity.",
 
     featuresColorTitle: "Color & body analysis",
     featuresColorBody:
@@ -56,7 +57,7 @@ const translations = {
 
     missionTitle: "Style that feels like you — and respects the planet.",
     missionLine1:
-      "We’re building more than a styling app. ReStyle is for people who care about looking good without feeding overconsumption.",
+      "We're building more than a styling app. ReStyle is for people who care about looking good without feeding overconsumption.",
     missionLine2:
       "By focusing on your existing wardrobe first, then smart resale and targeted buys, we help you build a style you love with a much lighter footprint.",
     missionCta: "Join the early access",
@@ -88,7 +89,7 @@ const translations = {
     problem2Title: "Nu știi ce te avantajează cu adevărat",
     problem2Body:
       "Puțini își cunosc paleta reală de culori sau proporțiile. ReStyle îți mapează nuanțele, contrastele și croielile care chiar te pun în valoare.",
-    problem3Title: "Dulap plin, dar „nu am cu ce să mă îmbrac”",
+    problem3Title: "Dulap plin, dar „nu am cu ce să mă îmbrac",
     problem3Body:
       "Cel mai sustenabil outfit e construit din ce ai deja. ReStyle îți deblochează combinații noi și te ajută să vinzi hainele nefolosite pe Vinted.",
 
@@ -134,6 +135,7 @@ type Lang = "en" | "ro";
 export default function HomePage() {
   const year = new Date().getFullYear();
   const [lang, setLang] = useState<Lang>("ro");
+  const [modalOpen, setModalOpen] = useState(false);
   const t = translations[lang];
 
   return (
@@ -191,7 +193,10 @@ export default function HomePage() {
               </button>
             </div>
 
-            <button className="hidden rounded-full border border-brand-black px-4 py-1.5 text-xs font-medium text-brand-black transition hover:bg-brand-black hover:text-white sm:inline-flex sm:text-sm">
+            <button
+              onClick={() => setModalOpen(true)}
+              className="hidden rounded-full border border-brand-black px-4 py-1.5 text-xs font-medium text-brand-black transition hover:bg-brand-black hover:text-white sm:inline-flex sm:text-sm"
+            >
               {t.navJoin}
             </button>
           </div>
@@ -225,10 +230,20 @@ export default function HomePage() {
               </p>
 
               <div className="flex flex-col gap-3 pt-2 xs:flex-row xs:flex-wrap">
-                <button className="w-full rounded-full bg-brand-black px-6 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-black xs:w-auto">
+                <button
+                  onClick={() => setModalOpen(true)}
+                  className="w-full rounded-full bg-brand-black px-6 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-black xs:w-auto"
+                >
                   {t.heroCtaPrimary}
                 </button>
-                <button className="w-full rounded-full border border-brand-black px-6 py-2 text-sm font-medium text-brand-black transition hover:bg-brand-black hover:text-white xs:w-auto">
+                <button
+                  onClick={() =>
+                    document
+                      .getElementById("features")
+                      ?.scrollIntoView({ behavior: "smooth" })
+                  }
+                  className="w-full rounded-full border border-brand-black px-6 py-2 text-sm font-medium text-brand-black transition hover:bg-brand-black hover:text-white xs:w-auto"
+                >
                   {t.heroCtaSecondary}
                 </button>
               </div>
@@ -352,6 +367,12 @@ export default function HomePage() {
           </div>
         </div>
       </footer>
+
+      <WaitlistModal
+        isOpen={modalOpen}
+        onClose={() => setModalOpen(false)}
+        lang={lang}
+      />
     </div>
   );
 }
