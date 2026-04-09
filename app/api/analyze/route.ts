@@ -21,7 +21,7 @@ export async function POST(req: NextRequest) {
     const upstream = new FormData();
     upstream.append("image", image);
 
-    const response = await fetch(`${apiBase}/public/analyze`, {
+    const response = await fetch(`${apiBase}/public/analyse`, {
       method: "POST",
       body: upstream,
     });
