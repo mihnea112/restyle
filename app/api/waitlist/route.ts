@@ -22,13 +22,14 @@ export async function POST(req: NextRequest) {
     ]);
 
     if (error) {
-      // Unique constraint violation = already on the list
+      // 23505 = unique violation — email already on the list, not a real error
       if (error.code === "23505") {
         return NextResponse.json(
           { error: "You're already on the waitlist!" },
           { status: 409 },
         );
       }
+      // Only log unexpected errors
       console.error("Supabase error:", error);
       return NextResponse.json(
         { error: "Something went wrong. Please try again." },
@@ -38,7 +39,7 @@ export async function POST(req: NextRequest) {
 
     return NextResponse.json({ success: true }, { status: 200 });
   } catch (err) {
-    console.error("API error:", err);
+    console.error("Waitlist API error:", err);
     return NextResponse.json(
       { error: "Something went wrong. Please try again." },
       { status: 500 },

@@ -171,7 +171,7 @@ function ColorCard({ entry }: { entry: ColorEntry }) {
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
 export default function ColorAnalysisPage() {
-  const [lang, setLang] = useState<Lang>("ro");
+  const [lang, setLang] = useState<Lang>("en");
   const t = T[lang];
 
   const [step, setStep] = useState<Step>("upload");
